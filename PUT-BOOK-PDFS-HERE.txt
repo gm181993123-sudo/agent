@@ -1,0 +1,8 @@
+حطي ملفات كتب الوزارة (PDF) هنا بنفس الأسماء دي بالظبط:
+g1-arabic.pdf
+g1-languages.pdf
+g2-arabic-t1.pdf
+g2-arabic-t2.pdf
+g2-languages-t1.pdf
+g2-languages-t2.pdf
+الملفات نفسها مش موجودة في النسخة دي عشان حجمها كبير (78 ميجا) وعشان دي كتب وزارة — متنشرهاش في ريبو عام.
